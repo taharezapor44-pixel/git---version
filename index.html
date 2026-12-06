@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>یک سؤال کوچولو ❤️</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="hearts">
+      <span>♡</span>
+      <span>♥</span>
+      <span>♡</span>
+      <span>♥</span>
+      <span>♡</span>
+    </div>
+
+    <main class="container">
+      <!-- صفحه اول -->
+      <section class="card screen active" id="homeScreen">
+        <div class="top-heart">♡</div>
+
+        <p class="subtitle">یه سؤال کوچولو ازت دارم...</p>
+
+        <h1>
+          دوست داری با هم
+          <br />
+          بیشتر آشنا بشیم؟
+        </h1>
+
+        <p class="description">شاید شروع یک اتفاق قشنگ باشه! ✨</p>
+
+        <div class="buttons">
+          <button class="yes-btn" id="yesBtn">آره، چرا که نه؟ 💗</button>
+
+          <button class="no-btn" id="noBtn">نه 🙈</button>
+        </div>
+
+        <p class="footer">با کلی حس خوب، برای تو ❤️</p>
+      </section>
+
+      <!-- پنجره دکمه خیر -->
+      <div class="modal" id="noModal">
+        <div class="modal-box">
+          <div class="modal-heart">🥺</div>
+
+          <h2>اوه نه!</h2>
+
+          <p>
+            ناراحتم نکن، بزن بله!
+            <br />
+            پشیمون نمی‌شی‌ها 😂
+          </p>
+
+          <button class="yes-btn" id="closeModal">باشه، فکر می‌کنم 💗</button>
+        </div>
+      </div>
+
+      <!-- صفحه وارد کردن شماره -->
+      <section class="card screen" id="phoneScreen">
+        <div class="top-heart">💌</div>
+
+        <p class="subtitle">چه خبر خوبی!</p>
+
+        <h1>پس شماره‌تو بزن</h1>
+
+        <p class="description">خوشحال می‌شم بیشتر با هم آشنا بشیم.</p>
+
+        <form id="phoneForm">
+          <input
+            type="tel"
+            id="phoneInput"
+            placeholder="مثلاً 09123456789"
+            maxlength="15"
+            required
+            autocomplete="tel"
+          />
+
+          <label class="consent">
+            <input type="checkbox" id="consentCheck" required />
+            <span> موافقم شماره‌ام برای طاها ارسال شود. </span>
+          </label>
+
+          <button type="submit" class="yes-btn submit-btn">
+            بفرست برام 💌
+          </button>
+
+          <p class="privacy-note">شماره فقط با رضایت تو ارسال می‌شود.</p>
+        </form>
+      </section>
+
+      <!-- صفحه موفقیت -->
+      <section class="card screen" id="successScreen">
+        <div class="success-heart">💖</div>
+
+        <p class="subtitle">چه شروع قشنگی!</p>
+
+        <h1>پیامت به دستم رسید!</h1>
+
+        <p class="description">بقیه‌اش با من 😂❤️</p>
+
+        <div class="success-decoration">✨ 💗 ✨</div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
