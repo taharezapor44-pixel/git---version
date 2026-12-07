@@ -83,9 +83,7 @@ async function processQueue() {
             },
             body: JSON.stringify({
               chat_id: chatId,
-              text:
-                "📩 شماره جدید با رضایت صاحب شماره دریافت شد:\n" +
-                contact.phone,
+              text: "📩 شماره با موفقیت دریافت شد:\n" + contact.phone,
             }),
             signal: AbortSignal.timeout(15000),
           },
