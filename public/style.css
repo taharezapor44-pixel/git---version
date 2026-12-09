@@ -340,3 +340,11 @@ form .btn {
     font-weight: 400 !important;
     line-height: 2;
 }
+.message-text {
+    color: #88758d;
+    font-family: "Vazirmatn", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 2.2;
+    margin: 15px 0 25px;
+}
