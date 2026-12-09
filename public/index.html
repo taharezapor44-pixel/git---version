@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Taha — My Digital Space</title>
+    <title>یک سورپرایز کوچک</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -20,11 +20,11 @@
       <section class="card screen active" id="homeScreen">
         <div class="main-icon">💌</div>
 
-        <span class="small-title">یه سؤال مهم...</span>
+        <span class="small-title">یه سؤال ازت دارم...</span>
 
         <h1>دوست داری با هم بیشتر آشنا بشیم؟</h1>
 
-        <p class="description">دیدی رفتم برات سایت طراحی کردما😂</p>
+       
 
         <div class="buttons">
           <button class="btn primary" id="yesBtn">آره، چرا که نه؟ 💗</button>
@@ -78,13 +78,16 @@
             required
           />
 
-          <label class="consent">
-            <input type="checkbox" id="consentCheck" />
-            <span>
-              موافقم شماره‌ام برای صاحب سایت از طریق تلگرام ارسال شود.
-            </span>
-            <span> اگه سایت قطع بود چند بار تلاش کن یا بهم پیام بده </span>
-          </label>
+          <div class="consent-text">
+    <label>
+        <input type="checkbox">
+        موافقم شماره‌ام برای صاحب سایت از طریق تلگرام ارسال شود.
+    </label>
+
+    <p>
+        اگر سایت قطع بود، چند بار تلاش کن یا بعداً دوباره پیام بده.
+    </p>
+</div>
 
           <p class="error-message" id="errorMessage"></p>
 
