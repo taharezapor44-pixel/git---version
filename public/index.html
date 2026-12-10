@@ -1,179 +1,128 @@
-
 <!doctype html>
 <html lang="fa" dir="rtl">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#101014" />
-  <title>یک سورپرایز کوچک</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>یک سورپرایز کوچک</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="background-hearts">💗　💕　✨　💖　💕</div>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <main class="container">
+      <!-- صفحه اول -->
+      <section class="card screen active" id="homeScreen">
+        <div class="main-icon">💌</div>
 
-  <link rel="stylesheet" href="style.css" />
-</head>
+        <span class="small-title">یه سؤال ازت دارم...</span>
 
-<body>
+        <h1>دوست داری با هم بیشتر آشنا بشیم؟</h1>
 
-  <div class="ambient ambient-one"></div>
-  <div class="ambient ambient-two"></div>
+       
 
-  <div class="background-hearts">
-    <span>✦</span>
-    <span>♡</span>
-    <span>✧</span>
-    <span>♡</span>
-    <span>✦</span>
-  </div>
+        <div class="buttons">
+          <button class="btn primary" id="yesBtn">آره، چرا که نه؟ 💗</button>
 
-  <main class="container">
-
-    <!-- صفحه اول -->
-    <section class="card screen active" id="homeScreen">
-
-      <div class="main-icon">💌</div>
-
-      <span class="small-title">یه سؤال ازت دارم...</span>
-
-      <h1>دوست داری با هم بیشتر آشنا بشیم؟</h1>
-
-      <div class="mini-line"></div>
-
-      <div class="buttons">
-        <button class="btn primary" id="yesBtn">
-          آره، چرا که نه؟ 💗
-        </button>
-
-        <button class="btn secondary" id="noBtn">
-          نه 🙈
-        </button>
-      </div>
-
-      <p class="footer-text">
-        اینم شماره من: ۰۹۳۰۲۷۶۳۹۰۷
-      </p>
-
-    </section>
-
-    <!-- پنجره نه -->
-    <div class="modal-overlay" id="noModal">
-
-      <div class="modal">
-
-        <div class="modal-icon">💗</div>
-
-        <h2>ممنون که صادقانه گفتی</h2>
-
-        <p>
-          کاملاً قابل احترامه.
-          <br />
-          ممنون که وقت گذاشتی 🌷
-        </p>
-
-        <button class="btn primary" id="closeModal">
-          بستن
-        </button>
-
-      </div>
-
-    </div>
-
-    <!-- صفحه شماره -->
-    <section class="card screen" id="phoneScreen">
-
-      <div class="main-icon">📱</div>
-
-      <span class="small-title">یه قدم دیگه...</span>
-
-      <h1>خوشحالم که موافقی! 💕</h1>
-
-      <div class="mini-line"></div>
-
-      <p class="message-text">
-        اگه دوست داری، شمارت رو برام بذار تا خودم بهت پیام بدم.
-        <br />
-        یا خودت بهم پیام بده: ۰۹۳۰۲۷۶۳۹۰۷
-      </p>
-
-      <form id="contactForm">
-
-        <label for="phoneInput">شماره موبایلت</label>
-
-        <input
-          type="tel"
-          id="phoneInput"
-          placeholder="مثلاً ۰۹۱۲۳۴۵۶۷۸۹"
-          maxlength="15"
-          autocomplete="tel"
-          required
-        />
-
-        <div class="consent-text">
-
-          <label>
-            <input
-              type="checkbox"
-              id="consentCheck"
-              required
-            />
-            موافقم شماره‌ام برای صاحب سایت از طریق تلگرام ارسال شود.
-          </label>
-
-          <p>
-            ارسال شماره فقط با رضایت خودت انجام می‌شود.
-          </p>
-
+          <button class="btn secondary" id="noBtn">نه 🙈</button>
         </div>
 
-        <p class="error-message" id="errorMessage"></p>
+        <p class="footer-text">اینم شماره من:09302763907</p>
+      </section>
 
-        <button
-          type="submit"
-          class="btn primary"
-          id="submitBtn"
-        >
-          بفرست برام 💗
-        </button>
+      <!-- پنجره نه -->
+      <div class="modal-overlay" id="noModal">
+        <div class="modal">
+          <div class="modal-icon">🥹❤️</div>
 
-      </form>
+          <h2>یه چیزی ...</h2>
 
-      <button class="back-btn" id="backBtn">
-        برگشت
-      </button>
+          <p>
+            خیلی وقته ازت خوشم میاد! 🥹💗
+            <br />
+            گفتم شاید بد نباشه بالاخره بهت بگم...
+          </p>
 
-    </section>
-
-    <!-- صفحه موفقیت -->
-    <section class="card screen" id="successScreen">
-
-      <div class="success-icon">💌</div>
-
-      <span class="small-title">یه خبر خوب!</span>
-
-      <h1>پیامت با موفقیت ارسال شد! 🎉</h1>
-
-      <div class="mini-line"></div>
-
-      <p class="success-description">
-        خودم بهت پیام می‌دم ❤️
-        <br />
-        منتظرم بمون 😊
-      </p>
-
-      <div class="success-decoration">
-        💗　✦　🥹
+          <button class="btn primary" id="closeModal">
+            یه فرصت بهم بده 😊
+          </button>
+        </div>
       </div>
 
-      <p class="footer-text">
-        مراقب خودت باش 🌷
-      </p>
+      <!-- صفحه شماره -->
+      <section class="card screen" id="phoneScreen">
+        <div class="main-icon">📱</div>
 
-    </section>
+        <span class="small-title">یه قدم دیگه...</span>
 
-  </main>
+        <h1>خوشحالم که موافقی! 💕</h1>
 
-  <script src="script.js"></script>
+        <p class="message-text">
+           اگه دوست داری، شمارت رو برام بذار تا خودم بهت پیام بدم.
+            <br>
+             یا خودت بهم پیام بده: ۰۹۳۰۲۷۶۳۹۰۷
+        </p>
 
-</body>
+
+
+
+        <form id="contactForm">
+          <label for="phoneInput">شماره موبایلت</label>
+
+          <input
+            type="tel"
+            id="phoneInput"
+            placeholder="مثلاً ۰۹۱۲۳۴۵۶۷۸۹"
+            maxlength="15"
+            required
+          />
+
+          <div class="consent-text">
+    <label>
+        <input type="checkbox" id="consentCheck">
+        موافقم شماره‌ام برای صاحب سایت از طریق تلگرام ارسال شود.
+    </label>
+
+    <p>
+        اگر سایت قطع بود، چند بار تلاش کن یا بعداً دوباره پیام بده.
+    </p>
+</div>
+
+          <p class="error-message" id="errorMessage"></p>
+
+          <button type="submit" class="btn primary" id="submitBtn">
+            بفرست برام 💗
+          </button>
+        </form>
+
+        <button class="back-btn" id="backBtn">برگشت</button>
+      </section>
+
+      <!-- صفحه موفقیت -->
+      <section class="card screen" id="successScreen">
+        <div class="success-icon">💌</div>
+
+        <span class="small-title">یه خبر خوب!</span>
+
+        <h1>پیامت با موفقیت ارسال شد! 🎉</h1>
+
+        <p class="success-description">
+          خودم بهت پیام می‌دم ❤️
+          <br />
+          منتظرم بمون 😊
+        </p>
+
+        <div class="success-decoration">💗　✨　🥹</div>
+
+        <p class="footer-text">مراقب خودت باش🌷</p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
 </html>
